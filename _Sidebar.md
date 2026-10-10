@@ -27,3 +27,4 @@
 - [[Compatibility]]
 - [[Commands and Config]]
 - [[For Addon Makers]]
+- [[Showcase Guide]]
