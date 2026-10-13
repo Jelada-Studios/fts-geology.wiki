@@ -1,4 +1,4 @@
-A short guide for filming the mod: a seed with good spots close together, and how to set off eruptions, quakes and storms on cue. Everything here was checked with 0.11.0.
+A short guide for filming the mod: a seed with good spots close together, and how to set off eruptions, quakes and storms on cue. Everything here was checked with 0.11.3.
 
 ## Setting up
 
@@ -24,9 +24,11 @@ Spawn is near 1000, -1752. `/geology find <place> tp` takes you to the nearest o
 | Rift valley | `/geology find rift tp` | 1000 63 -2040, next to spawn; water lies along its floor | same |
 | Subduction coast and volcanic arc | `/geology find subduction tp` | 4267 504 771 | same |
 | River valley | `/geology find valley tp` | 4443 441 526 | same |
-| Swallow hole (a river sinking into a cave) | `/geology find swallowhole tp` | 3655 111 -1734 | 3806 119 -2070 |
+| Swallow hole (a river sinking into a cave) | `/geology find swallowhole tp` | 3655 112 -1734 | 3806 121 -2070 |
 | Sinkhole | `/geology find sinkhole tp` | 3268 128 -1140 | same |
 | Oil field | `/geology find oil tp` | 1529 63 -1739, gas cap just under the surface | same |
+| Copper ore body (porphyry, rusty cap) | `/geology find porphyry tp` | 4392 429 147 | same |
+| Gold-bearing quartz reef | `/geology find reef tp` | 7532 174 -5453 | same |
 | Hot spot | `/geology find hotspot tp` | 13343 80 -6824 | 1075 66 -2129, near spawn |
 | Large stratovolcano | `/geology field strato tp` | 15200 -15249, active, summit at y 583 | 15173 -14866, extinct, with a crater lake |
 | Large shield volcano | `/geology field shield tp` | -4337 14350, active | same |
