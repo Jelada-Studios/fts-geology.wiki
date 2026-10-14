@@ -25,7 +25,7 @@ A volcano sleeps, rumbles, then erupts: a fountain of lava, flows down its slope
 - the geothermal probe reads the ground swelling.
 
 **The hazards:**
-- **Lava** flows and starts fires.
+- **Lava** flows and starts fires. A one-minute eruption sends its flows 100 to 140 blocks down a large volcano; for longer ones raise `volcanoEruptTicks` and `volcanoLavaCoolSeconds` together (three minutes and 30 seconds reach about 200 blocks). Minecraft lava runs only a few blocks over flat ground, so flows end near the volcano's foot.
 - **Bombs** land up to 80 blocks past the rim of a large volcano. A bomb falling into lava sinks, so the crater lake does not fill up with rock.
 - **Pyroclastic flows** pour out of stratovolcanoes and calderas: clouds of hot ash and gas, faster than you can run, reaching about 200 blocks from a large volcano. They burn, strip leaves, break glass and set wooden buildings on fire.
 - **Ash** falls in layers downwind. Three layers bury crops and turn farmland back to dirt. A flat roof gives way under it: glass and wool after two layers, wood after a few, stone at almost a full block, sooner in the rain. Obsidian and metal hold, and sloped roofs shed it. Ash in the air turns the view grey. It washes away about a layer a game day under open sky, faster in rain.
@@ -55,7 +55,7 @@ The **Volcano Igniter** (blaze powder, magma block, obsidian), set on a mountain
 - Operators: `/geology field [strato|shield|caldera|fissure|island|atoll|active|dormant|extinct...] [tp]` finds the nearest large volcano.
 - `/geology place strato|shield|caldera|fissure [medium]` builds one where you stand (not in a superflat world).
 - `/geology fissure start|here`, then `next`, `info` and `stop`, runs a fissure eruption.
-- Settings: `largeVolcanoes`, `volcanoUnrest`, `pyroclasticFlows` (0 turns them off), `volcanicGas`, `ashLoadCollapsesRoofs`, `fissureEruptions`.
+- Settings: `volcanoEruptions` (off, every volcano sleeps for good, the ones already in your world too; from 0.11.2), `volcanoLavaCoolSeconds` (how long a lava flow runs before its front freezes: higher for longer flows; from 0.11.2), `volcanoLavaBudget` (how much lava an eruption pours: more ground covered, not longer flows), `largeVolcanoes`, `volcanoUnrest`, `pyroclasticFlows` (0 turns them off), `volcanicGas`, `ashLoadCollapsesRoofs`, `fissureEruptions`.
 
 Advancement: **Fire Mountain**. The observatory instruments are on [[Instruments and Stations]].
 

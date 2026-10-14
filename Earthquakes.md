@@ -62,6 +62,27 @@ Blocks you place are remembered, so even a sand hut counts as a building. Blocks
 
 Fields that are pumped for oil get small quakes of their own, more as the oil runs out.
 
+## Holding a slope
+
+A slope above your house can come down on it, in a quake or after days of rain. What people build against that works
+here too:
+- **A retaining wall** at the foot of the slope, of stone, brick or concrete (cobblestone dry-stone walls hold too, a
+  little less). Build it as high as the ground it holds, two blocks thick, and set its base a block or more into the
+  ground. The ground behind it mostly stays put, and what does slide heaps up behind the wall instead of running on. A
+  thin, low or unfounded wall holds less and can lose its top course when the slope comes down against it.
+- **A terrace** is a stair of such walls, each step's front a wall.
+- **Anchors:** iron bars or chains driven down through the loose soil into the rock under it.
+- **Drains:** a column of gravel or a pipe sunk three or more blocks into the slope lets the water out; they help
+  against slides in rain.
+- **Trees:** roots bind the soil, and a wooded slope slides less than a bare one.
+
+In a test with the same quake shaking eight copies of one steep slope again and again, a sound wall cut the ground that
+slid by about two thirds, a thin dry-stone wall by under half, anchors by half, trees by a sixth and a terrace by nine
+tenths.
+
+Only blocks you place count as works. A build pasted in with a schematic or WorldEdit can be counted with
+`/geology built mark`, and `/geology slope` says what holds the slope where you stand. `slopeSupport` turns it all off.
+
 ## Reading a fault's past
 
 Dig a trench 3 blocks deep across a fault, within 16 blocks of its line, and the fault compass reads when that stretch last broke and how often it does. The geological map draws a stretch that broke recently dark and one that is overdue bright.

@@ -4,7 +4,7 @@
 
 ## At a glance
 
-- **Version:** 0.11 for Minecraft 1.20.1 (Forge).
+- **Version:** 0.11.3 for Minecraft 1.20.1 (Forge) and 1.21.1 (NeoForge).
 - **Required mods:** none.
 - **License:** GPL-3.0 from 0.11 on. Versions 0.10 and older were MIT.
 - **World:** a new default world type, 960 blocks tall, with real mountain data and its own rivers. Terralith works on top of it.

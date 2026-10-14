@@ -6,7 +6,7 @@ Players get their information from instruments. All mod commands are for operato
 
 **Fault Compass** (4 copper ingots, amethyst shard). Shows your plate, its speed (cm a year) and direction, and the nearest boundary: its type, direction, distance, how fast it closes or opens and how fast it shears. It tells you whether the fault is locked (storing strain) or creeping. In a trench across a fault it reads the fault's past (see [[Earthquakes]]).
 
-**Core Drill.** Hold it on the ground for two seconds and it drills 64 blocks. You get a **Core Sample** listing each layer with its real thickness, each deposit by how it formed, the water table and the soil moisture. A cave shows as a gap. Right-click the sample to read it again.
+**Core Drill.** Hold it on the ground for two seconds and it drills 64 blocks. You get a **Core Sample** listing each layer with its real thickness, each deposit by how it formed, the water table and the soil moisture. A cave shows as a gap. A core through a large ore body (from 0.11.3) also says where the body starts and ends and how much of it is ore. Right-click the sample to read it again.
 
 **Geothermal Probe.** Reads the heat flow (°C per km) and how well the ground suits a volcano, a geyser field or a hot spring. It tells you whether a well here would reach a hot water reservoir, how deep, and what a turbine on it would give; if the well would pay, steam rises from the ground. It also points to the nearest hot ground and reads soil water and groundwater depth. Near a volcano it reads the ground swelling and warns of carbon dioxide.
 

@@ -11,7 +11,7 @@ With Tectonic, TerraBlender, Biomes O' Plenty or BYG installed, the vanilla worl
 **FT's Geology (Tall)**, the default, is 960 blocks high at 10 m to a block and is the only one with Everest, K2 and the Matterhorn. **FT's Geology** keeps the normal height at 25 m to a block. Everything else works in both.
 
 **Does it work on a server?**
-Yes. The mod is needed on the server and on every client. All commands are for operators, and each world has its own config in `serverconfig/`.
+Yes. The mod is needed on the server and on every client. All commands are for operators, and on Forge each world has its own config in `serverconfig/` (on NeoForge one shared `config/fts_geology.toml`).
 
 **Will earthquakes wreck my base?**
 They can, if you build on or near a plate boundary. Use the fault compass to see how far the nearest boundary is. Give your buildings foundations, and build with stone, brick or concrete rather than cobblestone or sand. Server owners can lower `shakingDamage` or turn off `quakesBreakBuilds`. See [[Earthquakes]].
@@ -35,7 +35,7 @@ Yes. In the mod's world types, Distant Horizons draws far terrain straight from 
 Yes. The mod uses TFC's rock and ores, and leaves the climate and soil water to TFC.
 
 **Is there a NeoForge version?**
-0.11 is out for Forge 1.20.1 first. A NeoForge 1.21.1 version is being prepared.
+Yes, from 0.11.3: NeoForge 1.21.1, with the same world as the Forge version for the same seed. On NeoForge the server settings are in `config/fts_geology.toml`. TerraFirmaCraft and Alex's Mobs have no 1.21.1 versions, so those integrations are Forge only.
 
 **Something froze or broke. What do I send?**
 Open an issue on GitHub with your log (`logs/latest.log`), your mod list and, if the server froze, `logs/fts_geology_stall.txt`.

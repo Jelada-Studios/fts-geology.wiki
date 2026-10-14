@@ -50,7 +50,7 @@ Good first steps:
 ## For server owners
 
 - All `/geology` commands need operator level 2. Players get their information from instruments.
-- Settings live in each world's `serverconfig/fts_geology.toml`. Put a copy in `defaultconfigs/` to use it for every new world. See [[Commands and Config]].
+- Settings live in each world's `serverconfig/fts_geology.toml` on Forge (put a copy in `defaultconfigs/` to use it for every new world), and in `config/fts_geology.toml` on NeoForge. See [[Commands and Config]].
 - Two features are **off by default** and worth knowing about:
   - `soilWaterChangesGround`: droughts kill grass back and soil soaks up poured water (see [[Water and Soil]]);
   - `emergentEnabled`: player-built geysers (see [[Hot Springs and Geysers]]).

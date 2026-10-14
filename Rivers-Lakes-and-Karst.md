@@ -21,7 +21,9 @@ Rivers are made of their own block, **River Water** (`fts_geology:river_water`).
 
 - at each step the water falls in a curtain into a pool below;
 - the texture moves downstream, and boats and swimmers drift with it;
-- lakes and river mouths stay still.
+- lakes stay still.
+
+A river's floor tells you where you are: gravel and sand in the mountains, with the bare rock showing where the river has cut into it, sand and clay in the lowlands. Near the sea the bed rises gently to the sea floor and the banks lie back, so a river comes out through a raised coast in an opening valley; the sea floor round a mouth is sand, clay and gravel. A grown river is about four blocks deep (three in the normal world) and a stream one or two; a river keeps within a fifth of its own width and changes by a block at most every sixteen blocks. (Worlds made with 0.11.3 or later.)
 
 Foam gathers at the foot of each step, and leaves and sticks from the trees on the bank drift along until they stop in still water. After a downpour a river turns brown for a day or two. The water's colour also changes by biome: silty green on floodplains, glacial turquoise in the mountains.
 

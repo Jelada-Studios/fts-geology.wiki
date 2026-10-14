@@ -38,7 +38,7 @@ Spawn is near 1000, -1752. `/geology find <place> tp` takes you to the nearest o
 
 A placed volcano normally sleeps 10 to 30 minutes first. For filming, shorten that:
 
-1. With the world closed, open `<world>/serverconfig/fts_geology.toml` and set:
+1. With the world closed, open `<world>/serverconfig/fts_geology.toml` (on NeoForge `config/fts_geology.toml`) and set:
    ```
    volcanoDormantMinTicks = 600
    volcanoDormantMaxTicks = 1200
