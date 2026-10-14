@@ -17,7 +17,7 @@ You can see it in the grass: dry grass turns to straw, and grass over wet ground
 > - grass browns in a dry spell, and after a long drought it dies back to bare soil in patches, and no grass spreads until the rain comes back;
 > - a field with no water beside it stays moist while its soil is wet, the way rain-fed fields do;
 > - crops on a dry field slow down and stop;
-> - a hollow that stands in water for two days or more turns to mud, and dries out in a drought;
+> - a hollow that stands in water for two days or more turns to mud, and dries out a few days into a drought;
 > - water you pour on dry soil soaks away, fastest in sand and slowest in clay, and mulch keeps the soil under it wet.
 >
 > Grass within four blocks of water and anything a player placed are left alone. `/geology water weather dry|wet <days>` lets an operator try a drought or a wet spell without waiting.
@@ -75,6 +75,8 @@ A dam that is too thin creaks, leaks and breaks, sending a wave 1 to 3 blocks hi
 ## Sea water
 
 Sea water is salty. Farmland by the sea is not watered, and a bucket filled at sea holds **Sea Water**, which waters nothing where you pour it. Rivers, lakes, springs, wells and reservoirs are fresh. With Tough As Nails, sea water is dirty water.
+
+A field next to sea water also takes its salt (from 0.11.4). Its crops grow less and less, down to nothing on fully salt ground, whatever else waters them. Rain washes the salt out, a wet game day most of it, and fresh water by the field does too, more slowly. The Soil Moisture Probe shows how salt the ground is.
 
 ## Commands
 
