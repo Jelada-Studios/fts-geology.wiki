@@ -22,7 +22,7 @@ You can see it in the grass: dry grass turns to straw, and grass over wet ground
 >
 > Grass within four blocks of water and anything a player placed are left alone. `/geology water weather dry|wet <days>` lets an operator try a drought or a wet spell without waiting.
 
-After rain, **puddles** gather in hollows of ground that cannot take the water (rock, clay, paths, soaked soil) and dry from their edges. They never form on sand. With Puddles & Floods installed, its puddles appear in those same places instead.
+After rain, **puddles** gather in hollows of ground that cannot take the water (rock, clay, paths, soaked soil) and dry from their edges. They never form on sand, and from 0.12.0 only where the water cannot run off: where there is lower ground within two blocks, no puddle forms, so slopes stay dry. With Puddles & Floods installed, its puddles appear in those same places instead.
 
 ## Wells
 
@@ -49,11 +49,13 @@ New water piled on a thin cave roof, from a dam or a dug pond, can also bring th
 
 ## Rivers rising and falling
 
-- **Floods:** heavy rain on ground that is already soaked lifts a river a block over the low ground beside it, two in the heaviest rain, out to about three times its width. It goes down a layer at a time when the rain stops and leaves some mud. In a narrow valley it comes as a flash flood and carries things along.
+- **Floods (off by default from 0.12.0, `riverFloods`):** heavy rain on ground that is already soaked lifts a river a block over the low ground beside it, two in the heaviest rain, out to about three times its width. It goes down a layer at a time when the rain stops and leaves some mud. In a narrow valley it comes as a flash flood and carries things along.
 - **Droughts:** lakes drop a block and refill with the rain.
-- **Seasons (with Serene Seasons):** a snow-fed river rises a block or two at the thaw, a Mediterranean one in winter and a monsoon one in summer. In the dry season it drops a block and gravel bars show.
+- **Seasons (with Serene Seasons, `seasonalRivers`, on):** a snow-fed river runs high at the thaw, a Mediterranean one in winter and a monsoon one in summer. In the dry season it drops a block and gravel bars show. The high water is laid over the banks only with `seasonalHighWater` on (new, off by default); the low water of the dry season stays either way.
 - **Repair:** after a quake, a landslide or a cave collapse, rivers and lakes are laid back at their levels. Water taken out near a player flows back in from beside it, and a part you wall off stays dry.
-- **Ponds:** runoff that soaked ground cannot take fills closed hollows as ponds, which dry out layer by layer.
+- **Ponds (off by default from 0.12.0, `rainPondsInHollows`):** runoff that soaked ground cannot take fills closed hollows as ponds, which dry out layer by layer.
+
+`riverFloods` and `rainPondsInHollows` were on by default before 0.12.0. A config file that already exists keeps its old values.
 
 <!-- image: dam-spillway.png -->
 
@@ -76,11 +78,32 @@ A dam that is too thin creaks, leaks and breaks, sending a wave 1 to 3 blocks hi
 
 Sea water is salty. Farmland by the sea is not watered, and a bucket filled at sea holds **Sea Water**, which waters nothing where you pour it. Rivers, lakes, springs, wells and reservoirs are fresh. With Tough As Nails, sea water is dirty water.
 
-A field next to sea water also takes its salt (from 0.11.4). Its crops grow less and less, down to nothing on fully salt ground, whatever else waters them. Rain washes the salt out, a wet game day most of it, and fresh water by the field does too, more slowly. The Soil Moisture Probe shows how salt the ground is.
+**Salt fields** (new in 0.12.0, every world). A field next to sea water also takes its salt. Its crops grow less and less, down to nothing on fully salt ground, whatever else waters them. Rain washes the salt out, a wet game day most of it, and fresh water by the field does too, more slowly. The Soil Moisture Probe shows how salt the ground is.
+
+`seaWaterSalty` (on) covers both: with it off, sea water waters fields and leaves no salt.
+
+## Volcanic soil
+
+From 0.12.0, crops grow **three times as fast** on volcanic soil (`volcanicCropGrowth`, 3; 1 to 4):
+- on and round a large volcano;
+- in the volcanic highland and geothermal basin biomes, and in Yellowstone's caldera;
+- on the aprons of small and medium volcanoes;
+- wherever an eruption's ash fell, once the ash is two days old.
+
+Fresh ash smothers a field: crops on it grow at half speed. Warm ground over a geyser basin adds a quarter, but never more than four times in all. Bone meal is not changed. The alluvial plain biome has its own boost (`alluvialCropGrowth`, 1.5).
+
+Right-click soil with the Geologist's Hammer and it tells you how fast crops grow there.
+
+**Which plants.** Crops (`#minecraft:crops`) and the plants in the block tag `fts_geology:volcanic_fertile`, when rooted in soil of the tag `fts_geology:volcanic_fertile_soil`. The tag already holds Farmer's Delight rice, Farmer's Respite tea and coffee, Vinery grapes and Farm & Charm tomatoes. Some mods' plants grow on their own random tick and never ask the game's crop event; with `volcanicSoilExtraTicks` (on) they get extra random ticks on rich soil in the chunks round players. Their own rules and Serene Seasons' seasons still apply. Such a plant under a solid roof is not reached; under a glass roof (up to 16 blocks of glass and air) it is.
+
+**Ash as fertiliser** (`ashFertiliserChance`, 0.5). Volcanic ash used on a crop, a stem, a sapling or a berry bush works like bone meal half the time. The ash is used up either way. Crouch to lay the ash on the ground instead.
+
+Crops by a radiator or a hot spring can also grow through the winter: see [[Geothermal Heating and Building|Geothermal-Heating-and-Building]] and [[Hot Springs and Geysers]].
 
 ## Commands
 
 - `/geology water` shows the soil layers, surface water, groundwater, well drawdown and settling here.
 - `/geology water weather dry|wet <days> [radius]` plays a drought or a wet spell fast.
+- `/geology fertile` says whether the extra growth ticks on volcanic soil are on, and counts what they have done.
 
-See also: [[Weather]], [[Rivers, Lakes and Karst|Rivers-Lakes-and-Karst]], [[Hot Springs and Geysers]].
+See also: [[Weather]], [[Rivers, Lakes and Karst|Rivers-Lakes-and-Karst]], [[Hot Springs and Geysers]], [[Geothermal Heating and Building|Geothermal-Heating-and-Building]].

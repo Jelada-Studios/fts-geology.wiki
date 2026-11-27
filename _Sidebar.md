@@ -13,6 +13,7 @@
 **Events**
 - [[Earthquakes]]
 - [[Volcanoes]]
+- [[Yellowstone]]
 - [[Hot Springs and Geysers]]
 - [[Water and Soil]]
 - [[Weather]]
@@ -21,10 +22,12 @@
 **Building**
 - [[Instruments and Stations]]
 - [[Power]]
+- [[Geothermal Heating and Building|Geothermal-Heating-and-Building]]
 - [[Gas Machines and Oil]]
 
 **Reference**
 - [[Compatibility]]
 - [[Commands and Config]]
+- [[Changelog 0.12|Changelog-0.12]]
 - [[For Addon Makers]]
 - [[Showcase Guide]]

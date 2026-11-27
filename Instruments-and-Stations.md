@@ -1,8 +1,14 @@
-Players get their information from instruments. All mod commands are for operators.
+Players get their information from instruments. All mod commands are for operators, except `/geology report` and `/geology repair`, which every player may use.
 
 ## Hand tools
 
-**Geologist's Hammer** (2 iron ingots, 2 sticks). Right-click rock to see its class (volcanic, plutonic, sedimentary, metamorphic), how it formed and the layers under it in real metres. Hit an ore mineral to prospect for the deposit nearby (see [[Rocks, Ores and Fossils|Rocks-Ores-and-Fossils]]).
+**Geologist's Hammer** (2 iron ingots, 2 sticks). Right-click rock to see its class (volcanic, plutonic, sedimentary, metamorphic), how it formed and the layers under it in real metres. Hit an ore mineral to prospect for the deposit nearby (see [[Rocks, Ores and Fossils|Rocks-Ores-and-Fossils]]). Right-click soil and it also says how fast crops grow there (see [[Water and Soil]]).
+
+**Density reading** (new in 0.12.0). Crouch and right-click rock or soil with the hammer. It surveys the ore within 40 blocks round and 64 down, kind by kind (precious metal and gems, base metal, iron, coal), each graded from a trace to very rich, with where most of it lies and how deep. It also names a large ore body within 160 blocks. It is coarser than prospecting a mineral, and tells you where to start digging.
+
+**Gold Pan** (new in 0.12.0; 2 iron nuggets over an iron ingot). Use it on shallow water over sand or gravel. It keeps the heavy grains a stream carries down from ore further up it: gold below a quartz reef, green malachite below a porphyry copper, fewer the farther down you are. The pan says how far up the stream the source lies and which way. What else is in the pan tells you the rock the stream drains. A spot gives less each time it is panned.
+
+**Field Notebook** (new in 0.12.0; book, string and coal or charcoal). Carry it and it takes down every kind of rock and mineral the hammer names, with where you first struck it, the finds (a deposit prospected, an ore body, gold in the pan, a density reading that found something) and the quakes you feel. Right-click it to read it.
 
 **Fault Compass** (4 copper ingots, amethyst shard). Shows your plate, its speed (cm a year) and direction, and the nearest boundary: its type, direction, distance, how fast it closes or opens and how fast it shears. It tells you whether the fault is locked (storing strain) or creeping. In a trench across a fault it reads the fault's past (see [[Earthquakes]]).
 
@@ -38,9 +44,9 @@ From each quake it reads the distance (from the S minus P time), the magnitude a
 
 ## Weather station
 
-There are six instruments, each its own block: **Barometer** (pressure and its 3-hour trend), **Anemometer** (wind in knots and its direction; the cups spin), **Hygrometer**, **Rain Gauge** (mm an hour and the day's total), **Thermometer** and **Soil Moisture Probe**. Right-click to read one, or read it with a comparator (0 to 15).
+There are six instruments, each its own block: **Barometer** (pressure and its 3-hour trend), **Anemometer** (wind in knots and its direction; the cups spin), **Hygrometer**, **Rain Gauge** (mm an hour and the day's total), **Thermometer** and **Soil Moisture Probe**. Right-click to read one, or read it with a comparator (0 to 15). The barometer, hygrometer and thermometer can also hang on a wall.
 
-A **Weather Station Terminal** within 12 blocks keeps a day's record. Its tabs are Now, Charts, Forecast, Fields and Stations:
+A **Weather Station Terminal** reads the instruments within 12 blocks, above and below it too, and keeps a day's record. Its tabs are Now, Charts, Forecast, Fields and Stations:
 - the forecast covers three days: rough with a barometer alone, good with all six instruments;
 - with a soil probe it advises on fields: when to water, when to wait for rain, frost, and dry days for the harvest.
 
@@ -50,6 +56,8 @@ A **Weather Station Terminal** within 12 blocks keeps a day's record. Its tabs a
 
 Every terminal and seismograph joins one network. Whoever built a station, or an operator, can name it on its own screen. A terminal's Stations tab lists them all on a map and opens any of them from afar: a seismograph live, a terminal as it last read.
 
+The Stations tab can also set the seismographs that read the last quake in the order the P wave reached them: the first in gold, the others with how many seconds later ("+x.x s"). A button switches between **By distance** and **By arrival**. Under the map it shows the last quake the network read, its magnitude, how long ago, and how many stations read it.
+
 ## Volcano observatory
 
 - **Tiltmeter:** ground tilt in microradians, rising toward the volcano.
@@ -58,10 +66,18 @@ Every terminal and seismograph joins one network. Whoever built a station, or an
 
 Each reads the volcano's alert level: **GREEN** normal, **YELLOW** restless, **ORANGE** eruption likely, **RED** erupting or about to. The seismograph also keeps an hourly volcano record: swelling, swarm count, and whether it is rising.
 
+## Readings by command
+
+For operators and server consoles:
+- `/geology tan [player]`: what Tough As Nails makes of the air round you (or round that player): the shelter, how much of it is volcanic stone, the radiators in sight, warm ground near geysers and springs, and a volcanic winter's cold. See [[Geothermal Heating and Building|Geothermal-Heating-and-Building]].
+- `/geology heating`: the heat exchangers loaded, the radiators kept hot, and how much work the networks have taken; with Serene Seasons, how often crops by hot radiators were kept in season.
+- `/geology fertile`: whether the extra growth ticks on volcanic soil are on, and what they have done so far (see [[Water and Soil]]).
+- `/geology station read <pos>`: a weather station terminal's instruments and what they read now, on one line.
+
 ## Field guide and advancements
 
-The **Geological Field Guide** (book + copper ingot) has 52 pages in ten chapters, from the landscape to the commands.
+The **Geological Field Guide** (book + copper ingot) has 56 pages in ten chapters, from the landscape to the commands.
 
-The **Field Geology** advancement tab has 18 advancements: Field Geology, Reading the Rocks, Follow the Pyrite, Core Sample, Struck Ore, On the Line, On the Paper, Felt It, The Big One, Quicksand, Slope Failure, Hot Ground, Earth Power, Old Faithful, Fire Mountain, Geological Survey, Roof of the World and Three Summits.
+The **Field Geology** advancement tab has 22 advancements: Field Geology, Reading the Rocks, Colours in the Pan, Ore Underfoot, Field Notes, Follow the Pyrite, Core Sample, Struck Ore, On the Line, On the Paper, Safety First, Felt It, The Big One, Quicksand, Slope Failure, Hot Ground, Earth Power, Old Faithful, Fire Mountain, Geological Survey, Roof of the World and Three Summits.
 
 See also: [[Earthquakes]], [[Weather]], [[Volcanoes]].

@@ -1,9 +1,9 @@
-A short guide for filming the mod: a seed with good spots close together, and how to set off eruptions, quakes and storms on cue. Everything here was checked with 0.11.3.
+A short guide for filming the mod: a seed with good spots close together, and how to set off eruptions, quakes and storms on cue. Everything here was checked with 0.11.3 in the Tall world type; the commands work the same in 0.12, but the places in the table are for the Tall world. For 0.12's Relief world see [[Yellowstone]] and use `/geology find` there.
 
 ## Setting up
 
 - Make a new world in Creative with cheats on. Every mod command needs operator rights.
-- World Type: **FT's Geology (Tall)**. It is the default unless Tectonic, TerraBlender, Biomes O' Plenty or BYG is installed; then pick it under World Type.
+- World Type: **FT's Geology (Tall)**, picked under World Type (from 0.12 the default is FT's Geology (Relief)).
 - Seed: **7043559275810839504** (the seed of the 0.11 trailer). Most places below are the same with or without Terralith; four differ, and the table gives both.
 - Distant Horizons is worth having for the mountain shots.
 - Handy before filming:
